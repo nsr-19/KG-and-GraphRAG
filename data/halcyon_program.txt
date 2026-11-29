@@ -1,0 +1,25 @@
+The Halcyon program was the Lyra Space Agency's effort to land people on the Moon. Between 2032 and 2034 it flew six crewed missions. Each Halcyon crew had three members: a commander, a lander pilot and an orbiter pilot. Halcyon 1 launched on a Corvid III rocket and stayed in Earth orbit. The other five flights went to the Moon on the much larger Albatross V rocket.
+
+Halcyon 1 launched in May 2032 on a Corvid III rocket. It was the first crewed mission of the Halcyon program. The commander was Hannah Weiss, the lander pilot was Arjun Mehta and the orbiter pilot was Sofia Lindqvist. The lander was not ready, so Halcyon 1 tested the orbiter alone in Earth orbit.
+
+Halcyon 1 spent eleven days in Earth orbit and the orbiter performed almost perfectly. The crew did not. Hannah Weiss, Arjun Mehta and Sofia Lindqvist all caught head colds in the first days, and tempers frayed. Halcyon 1 is remembered for sharp exchanges between the crew and ground control over an overloaded schedule.
+
+Halcyon 2 launched in December 2032 on an Albatross V rocket. It was the second crewed mission of the Halcyon program. The commander was Ingrid Solberg, the lander pilot was Samuel Osei and the orbiter pilot was Amara Diallo. Halcyon 2 carried no lander. Its goal was to fly to the Moon and orbit it.
+
+Halcyon 2 was the first crew to leave Earth orbit. The engine burn that put Halcyon 2 into lunar orbit happened behind the Moon, out of radio contact, and ground control waited in silence for the signal to return. The crew circled the Moon ten times, and Amara Diallo took a famous photograph of the Earth rising over the lunar horizon.
+
+Halcyon 3 launched in April 2033 on an Albatross V rocket. It was the third crewed mission of the Halcyon program. The commander was Kenji Mori, the lander pilot was Omar Haddad and the orbiter pilot was Elena Petrova. Halcyon 3 was a full rehearsal for a landing, with every step except the touchdown.
+
+In lunar orbit, Kenji Mori and Omar Haddad flew the Halcyon 3 lander down to 14 kilometers above the surface while Elena Petrova waited in the orbiter. On the way back up, a switch left in the wrong position made the lander tumble for several seconds until Kenji Mori regained control. Halcyon 3 then returned safely to Earth.
+
+Halcyon 4 launched in July 2033 on an Albatross V rocket. It was the fourth crewed mission of the Halcyon program. The commander was Maya Okonkwo, the lander pilot was Daniel Reyes and the orbiter pilot was Priya Nair. The goal of Halcyon 4 was the first crewed landing on the Moon.
+
+During the descent of Halcyon 4, the guidance computer raised alarms and was steering toward a field of boulders. Maya Okonkwo took manual control and set the lander down on the Sea of Clouds with twenty seconds of fuel left. Maya Okonkwo and Daniel Reyes walked on the surface for two and a half hours while Priya Nair stayed in orbit.
+
+Halcyon 5 launched in November 2033 on an Albatross V rocket. It was the fifth crewed mission of the Halcyon program. The commander was Lucas Ferreira, the lander pilot was Sofia Lindqvist and the orbiter pilot was Amara Diallo. The goal of Halcyon 5 was a pinpoint landing next to an old uncrewed probe.
+
+Lightning struck Halcyon 5 twice in the first minute of flight and knocked out its instruments. A flight controller remembered an obscure switch that restored the data, and Halcyon 5 flew on. Lucas Ferreira landed 180 meters from the old uncrewed probe. Lucas Ferreira and Sofia Lindqvist made two moonwalks and brought pieces of the probe home.
+
+Halcyon 6 launched in April 2034 on an Albatross V rocket. It was the sixth and last crewed mission of the Halcyon program. The commander was Ingrid Solberg, the lander pilot was Arjun Mehta and the orbiter pilot was Omar Haddad. Halcyon 6 was meant to be the third landing on the Moon.
+
+Two days into Halcyon 6, an oxygen tank burst and the orbiter began to lose power and air. The landing was abandoned. Ingrid Solberg, Arjun Mehta and Omar Haddad moved into the lander and used it as a lifeboat, swinging around the Moon and heading home. They built an air filter adapter from spare parts and landed safely four days later.

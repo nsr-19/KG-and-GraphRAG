@@ -1,0 +1,25 @@
+The Tern program was the first human spaceflight program of the Lyra Space Agency. Between 2029 and 2031 it flew six crewed missions in Earth orbit, each carrying a commander and a pilot in a two-seat capsule launched on a Corvid II rocket. Its purpose was to practice the skills a Moon landing would need: changing orbit, spacewalking, long stays in space, rendezvous and docking.
+
+Tern 1 launched in April 2029 on a Corvid II rocket. It was the first crewed mission of the Tern program. The commander was Elena Petrova and the pilot was Samuel Osei. The goal of Tern 1 was simple: prove that a crew could fly the new capsule and bring it home safely.
+
+During Tern 1, Elena Petrova and Samuel Osei fired the capsule's thrusters by hand and changed their orbit, something no earlier crew of the agency had done. The flight lasted three orbits. The capsule produced less lift than predicted during re-entry, so Tern 1 splashed down 80 kilometers short of the recovery ship.
+
+Tern 2 launched in September 2029 on a Corvid II rocket. It was the second crewed mission of the Tern program. The commander was Ingrid Solberg and the pilot was Lucas Ferreira. The main goal of Tern 2 was the agency's first spacewalk, during a flight planned to last four days.
+
+On the first day of Tern 2, Lucas Ferreira opened the hatch and floated outside on a tether for 21 minutes while Ingrid Solberg flew the capsule. Getting back in was the hard part. The hatch latch jammed, and it took both astronauts pulling together to force it shut. Tern 2 then stayed in orbit for four days.
+
+Tern 3 launched in February 2030 on a Corvid II rocket. It was the third crewed mission of the Tern program. The commander was Samuel Osei and the pilot was Arjun Mehta. Tern 3 was an endurance flight, planned to last eight days, the length of a trip to the Moon and back.
+
+A few hours into Tern 3, pressure in the fuel cells that powered the capsule began to fall. Samuel Osei and Arjun Mehta switched off almost everything and drifted on minimal power for a day until the pressure recovered. A planned rendezvous exercise was cancelled, but Tern 3 completed all eight days.
+
+Tern 4 launched in August 2030 on a Corvid II rocket. It was the fourth crewed mission of the Tern program. The commander was Hannah Weiss and the pilot was Omar Haddad. The goal of Tern 4 was the agency's first rendezvous: catching another spacecraft in orbit.
+
+The first launch attempt of Tern 4 ended when the engines shut down on the pad one second after ignition. Hannah Weiss chose not to eject, which saved the capsule for a second attempt three days later. In orbit, Hannah Weiss and Omar Haddad chased an uncrewed target vehicle and flew within one meter of it for five hours. Tern 4 did not try to dock.
+
+Tern 5 launched in March 2031 on a Corvid II rocket. It was the fifth crewed mission of the Tern program. The commander was Maya Okonkwo and the pilot was Kenji Mori. The goal of Tern 5 was the agency's first docking of two spacecraft in orbit, planned as part of a three-day flight.
+
+Tern 5 docked with its target vehicle on the first try. Twenty-seven minutes later a stuck thruster sent the joined spacecraft into a roll that grew to one turn per second. Maya Okonkwo undocked and stopped the spin with the re-entry thrusters. Mission rules then required an immediate return, so Tern 5 came home after only eleven hours.
+
+Tern 6 launched in October 2031 on a Corvid II rocket. It was the sixth and final crewed mission of the Tern program. The commander was Lucas Ferreira and the pilot was Daniel Reyes. Tern 6 had two goals: dock again, and show that an astronaut could do useful work outside the capsule.
+
+The docking radar on Tern 6 failed during the approach, and Daniel Reyes worked out the final maneuvers by hand with a sextant and charts. After docking, Daniel Reyes made three spacewalks lasting five and a half hours in total. New handholds and foot restraints let him work without exhaustion, which had troubled earlier spacewalkers.

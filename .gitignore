@@ -1,0 +1,5 @@
+# Database password lives here: never commit or share it
+.env
+.venv/
+.ipynb_checkpoints/
+__pycache__/
