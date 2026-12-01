@@ -1,0 +1,21 @@
+This log records the supply problems Wrenfield Cycles had with its suppliers during 2025: what happened, how long it lasted and what it cost. Wrenfield's assembly plant keeps about three weeks of stock for most parts, so any stoppage longer than that halts bike production.
+
+In February 2025 workers at Brask Motion went on strike over pay, and nothing left its plant for twelve days. Wrenfield kept building bikes from stock, but only just. When the strike ended, Wrenfield paid for air freight to refill its shelves, at four times the usual shipping cost.
+
+In March 2025 Ferro Brakes recalled the Grip H4 brake. A batch of piston seals had been made from the wrong rubber and let brake fluid leak after a few weeks of riding. Wrenfield stopped shipping every bike fitted with the Grip H4 brake for sixteen days while Ferro Brakes replaced the seals. No rider was hurt.
+
+In April 2025 a truck carrying the Dock R1 rack from Altura Metalworks was held at the border for nine days because its certificates of origin were missing. Wrenfield had to park unfinished bikes outside the plant until the truck arrived. Altura Metalworks now sends the paperwork ahead of every truck.
+
+In May 2025 a fire broke out in a soldering hall at Calder Electronics. Nobody was hurt, but the hall that builds the Helm M5 controller was closed for three weeks. The Helm M3 controller is built in another hall and kept shipping. Wrenfield ran out of the Helm M5 controller for six days.
+
+In June 2025 riders reported that the Kite 500 motor cut out on long climbs. Halden Drives traced the fault to a temperature sensor glued in the wrong place, which made the motor shut down too early. Halden Drives reworked 1,400 units at its own cost, and the fix took five weeks to reach all dealers.
+
+In August 2025 the glass maker that Maren Systems relies on cut its deliveries by half. The lead time for the Lumen D2 display rose from nine weeks to twenty. The Lumen D1 display uses an older screen and was not affected. Wrenfield rationed the Lumen D2 display for the rest of the year.
+
+In September 2025 floods closed the Orrin Energy plant for nineteen days. The Pulse 60 battery ran out at Wrenfield after two weeks, and every bike that needs it could not be built for eleven days. Wrenfield held more stock of the Pulse 48 battery and got through without a stop.
+
+In October 2025 Wrenfield audited Tessel Power to check whether it could step in during an emergency. The audit found that Tessel Power could build only one fifth of the volume Wrenfield needs each month, and that two of its test stations were out of calibration. The auditors rated Tessel Power as not ready.
+
+In November 2025 Halden Drives announced a price increase of nine percent from January 2026, blaming the cost of magnets. Wrenfield has no contract clause that caps prices, so it must accept the increase or move volume elsewhere. Talks with Halden Drives were still open at the end of the year.
+
+In December 2025 Calder Electronics sent out a software update for the Helm M3 controller that drained the bike's power overnight when parked. Calder Electronics withdrew the update after four days and released a corrected version in January. About 900 riders had installed the faulty update.

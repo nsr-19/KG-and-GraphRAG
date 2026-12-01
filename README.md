@@ -13,6 +13,8 @@ Two Jupyter notebooks that accompany the *Knowledge Graphs & GraphRAG* lecture. 
 
 Both notebooks use **LangChain** with **Neo4j**. Part 2 uses **OpenAI models through OpenRouter**.
 
+An assignment that follows Part 2, with its worked solution, is in [assignment/](assignment/).
+
 ## Contents
 
 - [What is in this folder](#what-is-in-this-folder)
@@ -23,6 +25,7 @@ Both notebooks use **LangChain** with **Neo4j**. Part 2 uses **OpenAI models thr
 - [Part 1 in detail](#part-1-in-detail)
 - [Part 2 in detail](#part-2-in-detail)
 - [The sample data](#the-sample-data)
+- [The assignment](#the-assignment)
 - [Changing things](#changing-things)
 - [Troubleshooting](#troubleshooting)
 - [Safety](#safety)
@@ -35,6 +38,9 @@ Both notebooks use **LangChain** with **Neo4j**. Part 2 uses **OpenAI models thr
 | `part1_knowledge_graphs.ipynb` | Demo for Part 1 of the lecture. Saved with its outputs. |
 | `part2_graphrag.ipynb` | Demo for Part 2 of the lecture. Saved with its outputs. |
 | `data/tern_program.txt`, `data/halcyon_program.txt` | The two sample documents used in Part 2. The notebook writes these files itself, so they are here only for reference. |
+| `assignment/graphrag_assignment.ipynb` | The assignment that learners receive: a business case with `TODO` cells and self-checks. |
+| `assignment/graphrag_assignment_solution.ipynb` | The worked solution, with model answers and grading notes. Keep it from learners until they have submitted. |
+| `assignment/data/` | The three documents of the case. The assignment notebooks write these files themselves, so they are here only for reference. |
 | `Knowledge Graphs & GraphRAG.pptx` | The lecture deck. |
 | `.env` | Your credentials. **You create this file; it is not shared.** See below. |
 
@@ -170,6 +176,36 @@ Part 2 uses two short text files about a space agency that does not exist.
 **Why invented?** A model already knows the real Apollo missions and would answer from memory, which hides exactly the failures the lesson is about. With invented documents, every correct answer has to come from what was retrieved.
 
 The notebook writes both files from two of its own cells. To change the data, edit the text in those cells and run the notebook again from the top; editing the files in `data/` has no effect.
+
+## The assignment
+
+**Goal:** apply Part 2 to a business case. Part 1 is not assessed: the only Cypher a learner writes is for retrieval (the examples in the text-to-Cypher prompt and one retrieval query of the hybrid), and every other statement is provided.
+
+**The case.** Wrenfield Cycles, an invented e-bike maker, had a strike, a fire, a flood and a brake recall at its suppliers in 2025. Its document assistant, built on vector search, could not say which bikes each incident affected. The learner is the AI engineer who finds out why and builds a better one.
+
+**The data.** Three invented documents: a supplier directory, the product specifications and an incident log. Together they hold 27 paragraphs and about 1,400 words, covering 8 suppliers, 12 parts, 6 bike models and 10 incidents.
+
+| Task | What the learner does | Points |
+|---|---|---|
+| 1 | Rebuilds the vector-search assistant and shows where it fails | 15 |
+| 2 | Configures `LLMGraphTransformer` for a given data model, extracts the graph and checks it | 25 |
+| 3 | Writes the text-to-Cypher prompt and builds the `GraphCypherQAChain` | 20 |
+| 4 | Builds the hybrid retriever: text first, graph first, then both | 25 |
+| 5 | Runs the scoreboard, reports two risk findings and writes a recommendation memo | 15 |
+| Bonus | Turns the retrievers into tools for an agent | +10 |
+
+Each task ends with a short written question, and 35 of the 100 points are for those answers. Two of them need an experiment: removing one instruction from the graph extraction, and reasoning about a missing link between text and graph. The heading of each step shows its points.
+
+**How the two notebooks relate.** The solution is the assignment notebook with each `TODO` filled in and each written answer given. Every provided cell, **Check** cells included, is identical in both and carries the same cell id. If you change a provided cell, change it in both notebooks.
+
+**For the instructor**
+
+- Hand out `graphrag_assignment.ipynb` only.
+- The setup is the same as for Part 2, and the assignment uses the same database. It empties the database when it starts, as the demos do, and the demos can clear what the assignment leaves behind.
+- A working submission scores 1 of 4 for vector search, 2 of 4 for the graph and 4 of 4 for the hybrid on the case's four test questions. The saved solution shows these scores.
+- A full run of the solution takes about 5 minutes and costs a few cents of model usage.
+- The solution notebook carries a **Grading** note at the end of each task.
+- A learner whose graph does not pass the checks in Task 2 cannot do Tasks 3 to 5. The check prints the names that are wrong, which is usually enough to fix the instructions.
 
 ## Changing things
 

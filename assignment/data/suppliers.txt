@@ -1,0 +1,17 @@
+Wrenfield Cycles designs the main parts of its e-bikes and has them built by eight outside suppliers. Every part has one primary supplier, which builds most of the volume. Some parts also have a backup supplier, which is approved to build the same part and can take over when the primary supplier cannot deliver. A part without a backup supplier is called single-sourced.
+
+Halden Drives is based in Germany and has supplied Wrenfield since 2019. It is the primary supplier of the Kite 250 motor and the Kite 500 motor. Halden Drives builds both on one assembly line, with a lead time of six weeks. Its contract with Wrenfield runs until the end of 2027.
+
+Brask Motion is based in Poland and has supplied Wrenfield since 2021. It is the primary supplier of the Kite 750 motor and the backup supplier of the Kite 500 motor. Brask Motion is a small company with one plant and about 300 employees. Its lead time is eight weeks.
+
+Orrin Energy is based in Thailand and has supplied Wrenfield since 2018. It is the primary supplier of the Pulse 48 battery and the Pulse 60 battery. Orrin Energy is Wrenfield's largest supplier by spend: about a third of the cost of every bike goes to it. Its lead time is ten weeks.
+
+Tessel Power is based in Thailand and was approved by Wrenfield in 2023. It is the backup supplier of the Pulse 48 battery, and it is not the primary supplier of any part. So far Tessel Power has built only small trial batches for Wrenfield. Its lead time is twelve weeks.
+
+Calder Electronics is based in Malaysia and has supplied Wrenfield since 2020. It is the primary supplier of the Helm M3 controller and the Helm M5 controller, and the backup supplier of the Lumen D1 display. Calder Electronics also maintains the software that runs on both controllers. Its lead time is seven weeks.
+
+Maren Systems is based in Taiwan and has supplied Wrenfield since 2020. It is the primary supplier of the Lumen D1 display and the Lumen D2 display, and the backup supplier of the Helm M3 controller. Maren Systems buys all its screens from a single glass maker. Its lead time is nine weeks.
+
+Ferro Brakes is based in Portugal and has supplied Wrenfield since 2019. It is the primary supplier of the Grip H2 brake and the Grip H4 brake. Ferro Brakes machines the brake bodies in its own plant and buys seals and hoses from other companies. Its lead time is five weeks.
+
+Altura Metalworks is based in Mexico and has supplied Wrenfield since 2022. It is the primary supplier of the Dock R1 rack. Altura Metalworks cuts and welds the racks from steel tube and ships them by road. Its lead time of three weeks is the shortest of all Wrenfield's suppliers.

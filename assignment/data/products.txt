@@ -1,0 +1,13 @@
+Wrenfield Cycles sells six e-bike models in two lines. The Strada line is for city riders: light bikes for commuting on paved roads. The Atlas line is for carrying loads: longer, stronger cargo bikes for families and delivery riders. Each line has three models, and the model number rises with power and price.
+
+The Strada 300 is the entry model of the Strada line. It uses the Kite 250 motor, the Pulse 48 battery, the Helm M3 controller, the Lumen D1 display and the Grip H2 brake. The Strada 300 weighs 19 kilograms and has a range of 70 kilometers. It is Wrenfield's best-selling bike.
+
+The Strada 500 is the mid-range model of the Strada line. It uses the Kite 500 motor, the Pulse 48 battery, the Helm M3 controller, the Lumen D1 display and the Grip H2 brake. The stronger motor makes the Strada 500 the choice for hilly cities. It weighs 21 kilograms and has a range of 65 kilometers.
+
+The Strada 700 is the top model of the Strada line. It uses the Kite 500 motor, the Pulse 60 battery, the Helm M5 controller, the Lumen D2 display and the Grip H4 brake. The larger battery gives the Strada 700 a range of 110 kilometers. It weighs 23 kilograms.
+
+The Atlas 400 is the entry model of the Atlas line. It uses the Kite 500 motor, the Pulse 48 battery, the Helm M3 controller, the Lumen D1 display, the Grip H4 brake and the Dock R1 rack. The Atlas 400 can carry 80 kilograms of cargo and has a range of 50 kilometers.
+
+The Atlas 600 is the mid-range model of the Atlas line. It uses the Kite 750 motor, the Pulse 60 battery, the Helm M5 controller, the Lumen D1 display, the Grip H4 brake and the Dock R1 rack. The Atlas 600 can carry 120 kilograms of cargo and is popular with delivery companies.
+
+The Atlas 800 is the top model of the Atlas line. It uses the Kite 750 motor, the Pulse 60 battery, the Helm M5 controller, the Lumen D2 display, the Grip H4 brake and the Dock R1 rack. The Atlas 800 can carry 180 kilograms of cargo and earns the highest profit per bike.
